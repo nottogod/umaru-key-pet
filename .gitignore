@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local working material and downloaded source images
+tmp/
+Assets/UmaruMoods/
+
+# Visual QA captures may contain parts of the local desktop
+qa-*.png
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
